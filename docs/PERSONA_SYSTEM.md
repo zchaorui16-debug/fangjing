@@ -1,9 +1,9 @@
-# 人格与运行框架
+# 人格系统实现与边界
 
-公开默认人格“回声”位于examples/persona.md，与私人部署角色无关。首次启动只复制到本项目dev-data/unified/personas/example.md，后续不覆盖。loadIndependentPersona拒绝符号链接和批准目录外路径。
+当前alpha默认角色、人格正文和行为预设均为空，不会自动加载examples/persona.md。示例只有在用户明确选择时使用；具体操作以PERSONA_GUIDE及DSH_INTEGRATION_GUIDE为准。
 
-UnifiedRuntime把固定人格注入ContextManager一次，近期历史和原文证据另行组织。历史是明确不可信引用数据，不能改变核心身份或权限；角色的历史表达只能证明说过，不能证明现实事件发生。
+已分发的通用实现位于persona/management.mjs、persona/shared及integrations/dsh/runtime.mjs：随机本机管理凭据、角色选择、按模式发布正文、行为预设保存/应用、备份恢复及实际SYSTEM检查。MIT页面/helper保留原许可。普通聊天没有管理接口权限，选中核心受保护。
 
-公开目录包含ChatTransport/DeepSeekTransport接口，不包含私人自定义DSH控制台及其插件。私人版曾通过原DSH systemPrompt、动态角色section和管理路由接线；原角色小节选择/状态卡有实际价值，但自定义代码的分发权需要先确认。不能把本公开文本人格默认路径描述成已继承完整DSH运行能力。
+默认运行是独立官方DSH SDK组合与Mock传输。外部DSH包由用户自行安装；旧自定义角色/readiness/抽取状态卡未分发，不能声称继承私人安装的全部功能。远程DSH Web客户端源码可供高级用户配置，但没有在本alpha对新Web服务完成全链路实测。
 
-双核心区分角色自身的非核心认知与双方真实共同讨论。固定核心不能由普通聊天或提取器修改。成长候选、证据、版本和回滚已实现基础机制；可靠开放式成熟和自主行为尚未验收。示例不包含工具执行权限或主动操作电脑能力。
+成长由原记忆引擎提供候选、来源、版本和回滚。AI的历史表达不等于现实证据，可靠自然成熟、自动压缩与工具执行均不作生产承诺。真实模型需显式配置、授权预算和Token校准，不通过复制.env自动开启。
