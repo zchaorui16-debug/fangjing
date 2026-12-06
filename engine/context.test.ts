@@ -50,7 +50,7 @@ test("fixed core survives injection, capacity is bounded, and candidate probing 
     assert.equal(result.retrieval.queried, true);
     assert.equal((result.retrieval.audit as {modelUsed:boolean})?.modelUsed,false);
     assert.equal(result.messages[0].layer, "fixed");
-    assert(result.messages[0].content.includes("回声"));
+    assert(result.messages[0].content.includes(JSON.stringify(engine.core())));
     assert(
       result.usage.inputTokens +
         result.usage.outputReserve +

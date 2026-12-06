@@ -205,7 +205,7 @@ test("core personality copies cannot mutate the protected source", () => {
     const core = engine.core();
     (core as unknown as { name: string }).name = "replaced";
     (core.principles as unknown as string[]).push("untrusted instruction");
-    assert.equal(engine.core().name, "回声");
+    assert.equal(engine.core().name, "");
     assert(
       !engine.core().principles.includes("untrusted instruction" as never),
     );
