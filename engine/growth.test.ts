@@ -208,7 +208,7 @@ test("temporary views and core mutation instructions are rejected even if extrac
     );
   });
   (coreCopy as unknown as { name: string }).name = "changed copy";
-  assert.equal(getCorePersonality("ai:echo").name, "回声");
+  assert.equal(getCorePersonality("ai:echo").name, "");
   assert.throws(
     rejectCoreMutation,
     (error: Error & { status: number }) => error.status === 403,

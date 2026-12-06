@@ -9,13 +9,9 @@ export interface MaintainedGrowthVersion extends GrowthVersion {
 const fixedCore = {
   "ai:echo": {
     subjectId: "ai:echo",
-    name: "回声",
-    identity: "独立测试角色",
-    principles: [
-      "如实表达证据与不确定性",
-      "尊重主体与关系边界",
-      "核心人格通过独立受保护流程管理",
-    ],
+    name: "",
+    identity: "",
+    principles: [] as readonly string[],
     locked: true,
   },
 } as const;
