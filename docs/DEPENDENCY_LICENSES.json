@@ -1,0 +1,5553 @@
+[
+  {
+    "scope": ".",
+    "name": "@dimforge/rapier3d-compat",
+    "version": "0.12.0",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@esbuild/win32-x64",
+    "version": "0.25.12",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@fastify/accept-negotiator",
+    "version": "2.1.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@fastify/ajv-compiler",
+    "version": "4.0.9",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@fastify/deepmerge",
+    "version": "3.2.4",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@fastify/error",
+    "version": "4.3.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@fastify/fast-json-stringify-compiler",
+    "version": "5.2.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@fastify/forwarded",
+    "version": "3.1.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@fastify/merge-json-schemas",
+    "version": "0.2.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@fastify/proxy-addr",
+    "version": "5.1.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@fastify/send",
+    "version": "4.2.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@fastify/static",
+    "version": "10.1.11",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@huggingface/jinja",
+    "version": "0.5.13",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@huggingface/transformers",
+    "version": "3.8.1",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@img/sharp-win32-x64",
+    "version": "0.34.5",
+    "license": "Apache-2.0 AND LGPL-3.0-or-later",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "sharp",
+    "version": "0.34.5",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@img/colour",
+    "version": "1.1.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@img/sharp-win32-x64",
+    "version": "0.35.5",
+    "license": "Apache-2.0 AND LGPL-3.0-or-later",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@isaacs/fs-minipass",
+    "version": "4.0.1",
+    "license": "ISC",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@isaacs/nonrecursive-glob-match",
+    "version": "1.1.0",
+    "license": "BlueOak-1.0.0",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@lukeed/ms",
+    "version": "2.0.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@pinojs/redact",
+    "version": "0.4.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@protobufjs/aspromise",
+    "version": "1.1.2",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@protobufjs/base64",
+    "version": "1.1.2",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@protobufjs/codegen",
+    "version": "2.0.5",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@protobufjs/eventemitter",
+    "version": "1.1.1",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@protobufjs/fetch",
+    "version": "1.1.1",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@protobufjs/float",
+    "version": "1.0.2",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@protobufjs/path",
+    "version": "1.1.2",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@protobufjs/pool",
+    "version": "1.1.0",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@protobufjs/utf8",
+    "version": "1.1.2",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@rollup/rollup-win32-x64-gnu",
+    "version": "4.68.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@rollup/rollup-win32-x64-msvc",
+    "version": "4.68.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@tweenjs/tween.js",
+    "version": "23.1.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@types/estree",
+    "version": "1.0.10",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@types/node",
+    "version": "24.19.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@types/react",
+    "version": "19.2.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@types/react-dom",
+    "version": "19.2.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@types/stats.js",
+    "version": "0.17.4",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@types/three",
+    "version": "0.181.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@types/webxr",
+    "version": "0.5.24",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "@webgpu/types",
+    "version": "0.1.74",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "abstract-logging",
+    "version": "2.0.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "ajv",
+    "version": "8.20.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "ajv-formats",
+    "version": "3.0.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "fast-uri",
+    "version": "3.1.9",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "argparse",
+    "version": "2.0.1",
+    "license": "Python-2.0",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "atomic-sleep",
+    "version": "1.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "avvio",
+    "version": "9.3.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "balanced-match",
+    "version": "4.0.4",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "base64-js",
+    "version": "1.5.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "boolean",
+    "version": "3.2.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "brace-expansion",
+    "version": "5.1.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "chownr",
+    "version": "3.0.0",
+    "license": "BlueOak-1.0.0",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "content-disposition",
+    "version": "3.1.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "cookie",
+    "version": "2.0.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "csstype",
+    "version": "3.2.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "define-data-property",
+    "version": "1.1.4",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "define-properties",
+    "version": "1.2.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "depd",
+    "version": "2.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "dequal",
+    "version": "2.0.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "detect-libc",
+    "version": "2.1.2",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "detect-node",
+    "version": "2.1.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "es-define-property",
+    "version": "1.0.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "es-errors",
+    "version": "1.3.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "es6-error",
+    "version": "4.1.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "esbuild",
+    "version": "0.25.12",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "escape-html",
+    "version": "1.0.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "escape-string-regexp",
+    "version": "4.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "fast-decode-uri-component",
+    "version": "1.0.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "fast-deep-equal",
+    "version": "3.1.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "fast-json-stringify",
+    "version": "7.4.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "fast-querystring",
+    "version": "1.1.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "fast-uri",
+    "version": "4.2.4",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "fastify",
+    "version": "5.12.8",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "fastify-plugin",
+    "version": "6.0.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "fastq",
+    "version": "1.20.3",
+    "license": "ISC",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "fdir",
+    "version": "6.5.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "fflate",
+    "version": "0.8.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "find-my-way",
+    "version": "9.10.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "flatbuffers",
+    "version": "25.9.23",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "glob",
+    "version": "14.0.7",
+    "license": "BlueOak-1.0.0",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "global-agent",
+    "version": "3.0.0",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "globalthis",
+    "version": "1.0.4",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "gopd",
+    "version": "1.2.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "guid-typescript",
+    "version": "1.0.9",
+    "license": "ISC",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "has-property-descriptors",
+    "version": "1.0.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "http-errors",
+    "version": "2.0.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "inherits",
+    "version": "2.0.4",
+    "license": "ISC",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "ipaddr.js",
+    "version": "2.5.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "js-tiktoken",
+    "version": "1.0.21",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "js-yaml",
+    "version": "4.3.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "json-schema-ref-resolver",
+    "version": "3.0.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "json-schema-traverse",
+    "version": "1.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "json-stringify-safe",
+    "version": "5.0.1",
+    "license": "ISC",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "light-my-request",
+    "version": "6.8.1",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "long",
+    "version": "5.3.2",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "lru-cache",
+    "version": "11.5.4",
+    "license": "BlueOak-1.0.0",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "lucide-react",
+    "version": "0.468.0",
+    "license": "ISC",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "matcher",
+    "version": "3.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "meshoptimizer",
+    "version": "0.22.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "mime",
+    "version": "3.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "minimatch",
+    "version": "11.0.10",
+    "license": "BlueOak-1.0.0",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "minipass",
+    "version": "7.1.3",
+    "license": "BlueOak-1.0.0",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "minizlib",
+    "version": "3.1.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "nanoid",
+    "version": "3.3.20",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "object-keys",
+    "version": "1.1.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "on-exit-leak-free",
+    "version": "2.1.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "onnxruntime-common",
+    "version": "1.21.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "onnxruntime-node",
+    "version": "1.21.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "onnxruntime-web",
+    "version": "1.22.0-dev.20250409-89f8206ba4",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "onnxruntime-common",
+    "version": "1.22.0-dev.20250409-89f8206ba4",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "path-scurry",
+    "version": "3.0.3",
+    "license": "BlueOak-1.0.0",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "picocolors",
+    "version": "1.1.1",
+    "license": "ISC",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "picomatch",
+    "version": "4.0.7",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "pino",
+    "version": "10.4.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "pino-abstract-transport",
+    "version": "3.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "pino-std-serializers",
+    "version": "7.1.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "platform",
+    "version": "1.3.6",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "postcss",
+    "version": "8.5.33",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "process-warning",
+    "version": "5.1.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "protobufjs",
+    "version": "7.6.6",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "quick-format-unescaped",
+    "version": "4.0.4",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "react",
+    "version": "19.2.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "react-dom",
+    "version": "19.2.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "real-require",
+    "version": "1.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "require-from-string",
+    "version": "2.0.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "ret",
+    "version": "0.5.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "reusify",
+    "version": "1.1.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "rfdc",
+    "version": "1.4.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "roarr",
+    "version": "2.15.4",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "rollup",
+    "version": "4.68.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "safe-regex2",
+    "version": "5.1.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "safe-stable-stringify",
+    "version": "2.5.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "scheduler",
+    "version": "0.27.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "secure-json-parse",
+    "version": "4.1.1",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "semver",
+    "version": "7.8.6",
+    "license": "ISC",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "semver-compare",
+    "version": "1.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "serialize-error",
+    "version": "7.0.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "set-cookie-parser",
+    "version": "3.2.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "setprototypeof",
+    "version": "1.2.0",
+    "license": "ISC",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "sharp",
+    "version": "0.35.5",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "sonic-boom",
+    "version": "4.2.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "source-map-js",
+    "version": "1.2.2",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "split2",
+    "version": "4.2.0",
+    "license": "ISC",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "sprintf-js",
+    "version": "1.1.3",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "statuses",
+    "version": "2.0.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "tar",
+    "version": "7.5.23",
+    "license": "BlueOak-1.0.0",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "thread-stream",
+    "version": "4.2.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "three",
+    "version": "0.181.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "tinyglobby",
+    "version": "0.2.17",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "toad-cache",
+    "version": "3.7.4",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "toidentifier",
+    "version": "1.0.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "type-fest",
+    "version": "0.13.1",
+    "license": "(MIT OR CC0-1.0)",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "typescript",
+    "version": "5.9.3",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "undici-types",
+    "version": "7.24.6",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "vite",
+    "version": "7.2.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "ws",
+    "version": "8.23.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": ".",
+    "name": "yallist",
+    "version": "5.0.0",
+    "license": "BlueOak-1.0.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@agentclientprotocol/sdk",
+    "version": "1.4.0",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@anthropic-ai/sdk",
+    "version": "0.129.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@aws-sdk/client-bedrock-runtime",
+    "version": "3.1127.0",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@aws-sdk/core",
+    "version": "3.981.3",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@aws-sdk/credential-provider-env",
+    "version": "3.972.87",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@aws-sdk/credential-provider-http",
+    "version": "3.972.90",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@smithy/node-http-handler",
+    "version": "4.14.2",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@aws-sdk/credential-provider-ini",
+    "version": "3.973.34",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@aws-sdk/credential-provider-login",
+    "version": "3.972.95",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@aws-sdk/credential-provider-node",
+    "version": "3.972.82",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@aws-sdk/credential-provider-process",
+    "version": "3.972.87",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@aws-sdk/credential-provider-sso",
+    "version": "3.973.31",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@aws-sdk/token-providers",
+    "version": "3.1185.0",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@aws-sdk/credential-provider-web-identity",
+    "version": "3.972.93",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@aws-sdk/eventstream-handler-node",
+    "version": "3.972.44",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@aws-sdk/middleware-eventstream",
+    "version": "3.972.40",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@aws-sdk/middleware-websocket",
+    "version": "3.972.69",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@aws-sdk/nested-clients",
+    "version": "3.998.6",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@smithy/node-http-handler",
+    "version": "4.14.2",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@aws-sdk/signature-v4-multi-region",
+    "version": "3.996.53",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@aws-sdk/token-providers",
+    "version": "3.1127.0",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@aws-sdk/types",
+    "version": "3.975.2",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@aws-sdk/xml-builder",
+    "version": "3.972.44",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@aws/lambda-invoke-store",
+    "version": "0.3.0",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@babel/code-frame",
+    "version": "7.29.17",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@babel/helper-validator-identifier",
+    "version": "7.29.17",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@babel/runtime",
+    "version": "7.29.17",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/cordis",
+    "version": "4.0.5",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/cordis-plugin-group",
+    "version": "1.0.5",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/cordis-plugin-include",
+    "version": "1.0.10",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/cordis-plugin-loader",
+    "version": "1.0.6",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/cordis-plugin-timer",
+    "version": "1.1.7",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/cosmokit",
+    "version": "1.8.6",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-acp",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-acp-app",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-agent",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-agent-default-model",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-agent-instructions",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-agent-loop",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-agent-preset",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-agent-preset-registry",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-agent-tool-presentation",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-anonymous-user-id",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-api-account-controller",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-api-gateway",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-api-job-controller",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-api-remote-access",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-api-remotes",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-api-session-controller",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-api-settings-controller",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-api-terminal-controller",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-api-workspace-controller",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-api-workspace-files",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-app-boot",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-atomic-write",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-attachment",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-attachment-local",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-authorization",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-base",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-bash-local",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-bash-sandbox",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-brand",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-chunked-list",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-connection",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-file-upload",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-hmr",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-locale",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-modules",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-product-analytics",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-resources",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-shortcuts",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-agent-preset",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-approval",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-attachment",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-brand-official",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-chat",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-commands",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-conversation",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-cordis",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-deepseek-model-label-1017",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-deliverables",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-directory-picker-browse",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-directory-picker-native",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-goal",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-input-trigger",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-jobs",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-layout",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-message-feedback",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-model-selection",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-open-in-app",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-permission-presets",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-plan",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-plugin-manager",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-plugin-market",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-reference",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-renderer",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-schedule",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-secret-mask",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-session",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-settings",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-settings-account",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-settings-agent-loop",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-settings-general",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-settings-models",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-settings-plugin-inventory",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-settings-plugins",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-settings-session-log",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-settings-shell",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-settings-subagent",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-settings-web-search",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-shortcuts",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-sidebar",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-sidebar-browser",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-sidebar-files",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-sidebar-right",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-sidebar-terminal",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-skill",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-subagent",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-theme",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-tool",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-trajectory",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-user-questions",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-workflow-run",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-client-ui-workspace",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-cmdline",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-command-compact",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-command-feedback",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-command-goal",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-commands",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-compaction",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-compaction-basic",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-compaction-image-offload",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-compaction-tool-result-pruner",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-config-editor",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-cordis-client-runner",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-cordis-host-runner",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-credentials",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-credentials-local",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-deepseek-account",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-deepseek-account-platform",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-deepseek-llm-api-extensions",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-deque",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-experimental-agent-team",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-experimental-agent-team-profile",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-experimental-api-speech-to-text",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-experimental-auto-review",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-experimental-badge-skill-bundle",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-experimental-client-ui-agent-team",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-experimental-client-ui-cot-translation",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-experimental-client-ui-voice-input",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-experimental-cot-translation-bundle",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-experimental-inspector",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-experimental-inspector-profile",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-experimental-plugin-market-bundle",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-experimental-ralph-bundle",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-experimental-session-inspector",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-experimental-session-search",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-experimental-session-titles-bundle",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-experimental-speech-to-text",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-experimental-speech-to-text-sensevoice",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-experimental-terminal-bundle",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-experimental-tool-agent-team",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-experimental-tool-worktree",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-experimental-translator",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-experimental-voice-input-bundle",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-experimental-worktree",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-file-reference",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-file-reference-local",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-fs",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-fs-local",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-fs-observation-policy",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-fs-sandbox",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-goal",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-goal-round-driver",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-harness-dev-context",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-headless",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-hmr",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-home-paths",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-host-directory-picker",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-host-directory-picker-auto",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-host-directory-picker-browse",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-host-directory-picker-native",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-host-frontend-static",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-host-open-in-app",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-host-plugin-inventory",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-host-product-telemetry-otel",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-host-webserver",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-http-proxy",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-jobs",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-jobs-local",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-launch-environment",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-lazy-require",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-llm",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-llm-deepseek",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-llm-deepseek-account",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-llm-deepseek-api-key",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-llm-pi-ai",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-llm-retry",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-mcp-client",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-mcp-resources",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-message-feedback",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-native-command",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-office-to-pdf",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-otel",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-output-retention",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-package-manifest",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-permission-presets",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-persona",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-plan-mode",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-plugin-manager",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-plugin-market",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-plugin-market-index",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-plugin-package-inventory-deepseek",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-ptc-runtime",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-ptc-runtime-node",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-pwsh-local",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-pwsh-sandbox",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-repeat-tool-reminder",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-sandbox",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-sandbox-local",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-sandbox-policy",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-sandbox-windows-acl",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-schedule",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-scope",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-sdk-app",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-sdk-jsonrpc-server",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-sdk-minimal",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-sdk-protocol",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-session",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-session-checkpoint-policy",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-session-format",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-session-format-catalog",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-session-format-v0-to-v1",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-session-format-v1-to-v2",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-session-format-v2-to-v3",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-session-format-v3-to-v4",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-session-log-deepseek",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-session-log-export",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-session-persistence",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-session-persistence-jsonl",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-session-projection",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-session-projection-cache",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-session-query",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-session-query-sqlite",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-session-reference",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-session-stats",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-session-telemetry",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-session-telemetry-otel",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-session-title",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-session-title-all-prompts-llm",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-session-title-first-prompt-llm",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-session-title-llm",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-session-turn-outline",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-settings",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-shell",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-shell-env",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-skill",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-skill-badge",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-skill-filesystem",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-skill-office",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-spill",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-spill-local",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-spill-policy",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-storage",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-storage-domain",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-storage-json",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-subagent",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-subagent-fork-in-process",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-subagent-spawn-in-process",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-subprocess",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-subprocess-local",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-system-prompt",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-terminal",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-terminal-bash",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-time-context",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-timeout",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tmux-context",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-token-meter",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tool-ask-user",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tool-bash",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tool-bash-persistent",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tool-call-timeout-policy",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tool-cordis",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tool-fs",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tool-fs-search",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tool-goal",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tool-jobs",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tool-present",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tool-pwsh",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tool-pwsh-persistent",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tool-ralph",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tool-schedule",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tool-session-query",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tool-skill",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tool-str-replace-editor",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tool-subagent",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tool-subagent-control",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tool-terminal",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tool-todo",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tool-web",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tool-workflow",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tool-working-directory",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tool-workspace-dependencies",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-tools",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-typert-loader",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-typert-protocol",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-typert-registry",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-user-approval",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-user-questions",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-util-code-language",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-util-crypto",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-util-time",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-util-values",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-util-workspace-path",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-web",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-web-app",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-web-deepseek-api",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-web-fetch-http",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-web-frontend",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-web-search-deepseek",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-win32-process",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-workflow",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-workflow-ptc",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-working-directory",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-workspace",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/dsh-workspace-changes",
+    "version": "0.2.1-rc.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/libreoffice-kit",
+    "version": "0.1.5",
+    "license": "MPL-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/libreoffice-kit-win32-x64",
+    "version": "0.1.5",
+    "license": "MPL-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "fflate",
+    "version": "0.8.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/node-addon-system",
+    "version": "0.1.2",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@deepseek-ai/schemastery",
+    "version": "3.18.5",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@earendil-works/pi-ai",
+    "version": "1.8.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@earendil-works/pi-schema",
+    "version": "1.8.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@earendil-works/pi-telemetry",
+    "version": "1.8.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@eslint-community/regexpp",
+    "version": "4.12.4",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@google/genai",
+    "version": "3.6.1",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@img/colour",
+    "version": "1.1.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@img/sharp-win32-x64",
+    "version": "0.35.5",
+    "license": "Apache-2.0 AND LGPL-3.0-or-later",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@joplin/turndown-plugin-gfm",
+    "version": "1.0.71",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@js-temporal/polyfill",
+    "version": "0.5.1",
+    "license": "ISC",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@keyv/serialize",
+    "version": "1.1.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@koromix/koffi-win32-x64",
+    "version": "3.1.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@mixmark-io/domino",
+    "version": "2.2.0",
+    "license": "BSD-2-Clause",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@modelcontextprotocol/client",
+    "version": "2.2.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@modelcontextprotocol/core",
+    "version": "2.2.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@opentelemetry/api",
+    "version": "1.9.1",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@opentelemetry/api-logs",
+    "version": "0.222.0",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@opentelemetry/core",
+    "version": "2.11.0",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@opentelemetry/otlp-exporter-base",
+    "version": "0.222.0",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@opentelemetry/otlp-transformer",
+    "version": "0.222.0",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@opentelemetry/resources",
+    "version": "2.11.0",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@opentelemetry/sdk-logs",
+    "version": "0.222.0",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@opentelemetry/sdk-metrics",
+    "version": "2.11.0",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@opentelemetry/sdk-trace",
+    "version": "2.11.0",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@opentelemetry/semantic-conventions",
+    "version": "1.45.0",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@protobufjs/aspromise",
+    "version": "1.1.2",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@protobufjs/base64",
+    "version": "1.1.2",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@protobufjs/codegen",
+    "version": "2.0.5",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@protobufjs/eventemitter",
+    "version": "1.1.1",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@protobufjs/fetch",
+    "version": "1.1.1",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@protobufjs/float",
+    "version": "1.0.2",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@protobufjs/path",
+    "version": "1.1.2",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@protobufjs/pool",
+    "version": "1.1.0",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@protobufjs/utf8",
+    "version": "1.1.2",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@sec-ant/readable-stream",
+    "version": "0.4.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@sindresorhus/is",
+    "version": "7.2.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@sindresorhus/merge-streams",
+    "version": "4.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@smithy/core",
+    "version": "3.42.0",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@smithy/credential-provider-imds",
+    "version": "4.6.0",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@smithy/fetch-http-handler",
+    "version": "5.8.1",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@smithy/node-http-handler",
+    "version": "4.12.1",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@smithy/signature-v4",
+    "version": "5.7.6",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@smithy/types",
+    "version": "4.21.0",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@standard-schema/spec",
+    "version": "1.1.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@swc/helpers",
+    "version": "0.5.24",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@types/http-cache-semantics",
+    "version": "4.2.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@types/node",
+    "version": "26.6.11",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@types/retry",
+    "version": "0.12.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@vscode/ripgrep",
+    "version": "1.18.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@vscode/ripgrep-win32-x64",
+    "version": "1.18.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@xterm/addon-serialize",
+    "version": "0.14.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "@xterm/headless",
+    "version": "6.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "agent-base",
+    "version": "9.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "ajv",
+    "version": "8.20.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "argparse",
+    "version": "2.0.1",
+    "license": "Python-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "base64-js",
+    "version": "1.5.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "bignumber.js",
+    "version": "9.3.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "bowser",
+    "version": "2.15.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "brotli",
+    "version": "1.3.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "buffer-equal-constant-time",
+    "version": "1.0.1",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "bundle-name",
+    "version": "4.1.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "byte-counter",
+    "version": "0.1.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "bytes",
+    "version": "3.1.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "cacheable-lookup",
+    "version": "7.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "cacheable-request",
+    "version": "13.0.19",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "chokidar",
+    "version": "5.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "clone",
+    "version": "2.1.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "commander",
+    "version": "15.1.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "compressible",
+    "version": "2.0.18",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "compression",
+    "version": "1.8.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "negotiator",
+    "version": "0.6.4",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "content-type",
+    "version": "2.1.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "cross-spawn",
+    "version": "7.1.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "data-uri-to-buffer",
+    "version": "4.0.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "debug",
+    "version": "2.6.9",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "decompress-response",
+    "version": "10.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "default-browser",
+    "version": "5.5.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "default-browser-id",
+    "version": "5.0.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "define-lazy-prop",
+    "version": "3.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "depd",
+    "version": "2.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "destroy",
+    "version": "1.2.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "detect-libc",
+    "version": "2.1.2",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "dfa",
+    "version": "1.2.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "diff",
+    "version": "9.0.0",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "ecdsa-sig-formatter",
+    "version": "1.0.11",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "ee-first",
+    "version": "1.1.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "encodeurl",
+    "version": "2.0.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "escape-html",
+    "version": "1.0.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "etag",
+    "version": "1.8.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "eventsource",
+    "version": "3.0.7",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "eventsource-parser",
+    "version": "3.1.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "execa",
+    "version": "10.2.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "extend",
+    "version": "3.0.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "fast-deep-equal",
+    "version": "3.1.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "fast-uri",
+    "version": "3.1.9",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "fetch-blob",
+    "version": "3.2.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "fflate",
+    "version": "0.8.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "figures",
+    "version": "6.1.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "fontkit",
+    "version": "2.0.4",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "form-data-encoder",
+    "version": "4.1.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "formdata-polyfill",
+    "version": "4.0.10",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "fresh",
+    "version": "2.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "gaxios",
+    "version": "7.3.1",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "agent-base",
+    "version": "7.1.4",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "debug",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "https-proxy-agent",
+    "version": "7.0.6",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "ms",
+    "version": "2.1.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "gcp-metadata",
+    "version": "8.1.2",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "get-stream",
+    "version": "9.0.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "google-auth-library",
+    "version": "10.9.1",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "google-logging-utils",
+    "version": "1.1.3",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "got",
+    "version": "14.6.6",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "http-cache-semantics",
+    "version": "4.3.0",
+    "license": "BSD-2-Clause",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "http-errors",
+    "version": "2.0.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "http-proxy-agent",
+    "version": "9.1.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "debug",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "ms",
+    "version": "2.1.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "http2-wrapper",
+    "version": "2.2.4",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "https-proxy-agent",
+    "version": "9.1.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "debug",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "ms",
+    "version": "2.1.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "human-signals",
+    "version": "8.0.1",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "inherits",
+    "version": "2.0.4",
+    "license": "ISC",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "ipaddr.js",
+    "version": "2.5.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "is-docker",
+    "version": "3.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "is-in-ssh",
+    "version": "1.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "is-inside-container",
+    "version": "1.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "is-plain-obj",
+    "version": "4.1.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "is-stream",
+    "version": "4.0.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "is-unicode-supported",
+    "version": "2.1.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "is-wsl",
+    "version": "3.1.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "isexe",
+    "version": "2.0.0",
+    "license": "ISC",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "jose",
+    "version": "6.3.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "js-tokens",
+    "version": "4.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "js-yaml",
+    "version": "4.3.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "jsbi",
+    "version": "4.3.2",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "json-bigint",
+    "version": "1.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "json-schema-to-ts",
+    "version": "3.1.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "json-schema-traverse",
+    "version": "1.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "jwa",
+    "version": "2.0.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "jws",
+    "version": "4.0.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "keyv",
+    "version": "5.6.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "koffi",
+    "version": "3.1.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "long",
+    "version": "5.3.2",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "lowercase-keys",
+    "version": "3.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "mime-db",
+    "version": "1.54.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "mime-types",
+    "version": "3.0.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "mimic-response",
+    "version": "4.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "minisearch",
+    "version": "7.2.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "ms",
+    "version": "2.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "negotiator",
+    "version": "1.1.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "node-addon-api",
+    "version": "7.1.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "node-addon-native-custom-loader",
+    "version": "0.1.10",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "node-addon-require-builtin",
+    "version": "0.1.10",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "node-addon-require-builtin-win32-x64-msvc",
+    "version": "0.1.10",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "node-domexception",
+    "version": "1.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "node-fetch",
+    "version": "3.3.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "node-pty",
+    "version": "1.2.0-beta.15",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "normalize-url",
+    "version": "8.1.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "npm-run-path",
+    "version": "6.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "path-key",
+    "version": "4.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "on-finished",
+    "version": "2.4.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "on-headers",
+    "version": "1.1.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "open",
+    "version": "11.0.4",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "openai",
+    "version": "7.59.0",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "p-cancelable",
+    "version": "4.0.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "p-limit",
+    "version": "7.3.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "p-retry",
+    "version": "4.6.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "pako",
+    "version": "0.2.9",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "parse-ms",
+    "version": "4.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "parseurl",
+    "version": "1.3.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "partial-json",
+    "version": "0.1.7",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "path-key",
+    "version": "3.1.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "picocolors",
+    "version": "1.1.1",
+    "license": "ISC",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "picomatch",
+    "version": "4.0.7",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "pkce-challenge",
+    "version": "5.0.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "powershell-utils",
+    "version": "0.2.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "pretty-ms",
+    "version": "9.3.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "protobufjs",
+    "version": "7.6.6",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "proxy-agent-negotiate",
+    "version": "1.1.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "quick-lru",
+    "version": "5.1.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "range-parser",
+    "version": "1.3.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "readdirp",
+    "version": "5.1.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "require-from-string",
+    "version": "2.0.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "resolve-alpn",
+    "version": "1.2.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "resolve.exports",
+    "version": "2.0.4",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "responselike",
+    "version": "4.0.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "restructure",
+    "version": "3.0.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "retry",
+    "version": "0.13.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "run-applescript",
+    "version": "7.1.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "safe-buffer",
+    "version": "5.2.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "saxes",
+    "version": "6.0.0",
+    "license": "ISC",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "semver",
+    "version": "7.8.6",
+    "license": "ISC",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "send",
+    "version": "1.2.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "debug",
+    "version": "4.4.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "ms",
+    "version": "2.1.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "serve-static",
+    "version": "2.2.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "setprototypeof",
+    "version": "1.2.0",
+    "license": "ISC",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "sharp",
+    "version": "0.35.5",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "shebang-command",
+    "version": "2.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "shebang-regex",
+    "version": "3.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "sherpa-onnx-node",
+    "version": "1.13.8",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "sherpa-onnx-win-x64",
+    "version": "1.13.8",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "signal-exit",
+    "version": "4.1.0",
+    "license": "ISC",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "standardwebhooks",
+    "version": "1.4.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "statuses",
+    "version": "2.0.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "strip-final-newline",
+    "version": "4.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "tiny-inflate",
+    "version": "1.0.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "toidentifier",
+    "version": "1.0.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "ts-algebra",
+    "version": "2.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "tslib",
+    "version": "2.9.1",
+    "license": "0BSD",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "turndown",
+    "version": "7.2.5",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "type-fest",
+    "version": "4.41.0",
+    "license": "(MIT OR CC0-1.0)",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "undici",
+    "version": "8.11.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "undici-types",
+    "version": "8.9.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "unicode-properties",
+    "version": "1.4.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "unicode-trie",
+    "version": "2.0.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "unicorn-magic",
+    "version": "0.3.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "vary",
+    "version": "1.1.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "web-streams-polyfill",
+    "version": "3.3.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "which",
+    "version": "2.0.2",
+    "license": "ISC",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "which-command",
+    "version": "0.1.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "ws",
+    "version": "8.23.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "wsl-utils",
+    "version": "1.0.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "xmlchars",
+    "version": "2.2.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "yaml",
+    "version": "2.9.1",
+    "license": "ISC",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "yocto-queue",
+    "version": "1.2.2",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "yoctocolors",
+    "version": "2.2.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "integrations/dsh",
+    "name": "zod",
+    "version": "4.6.7",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "clients/web",
+    "name": "@oxc-project/types",
+    "version": "0.156.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "clients/web",
+    "name": "@rolldown/binding-win32-x64-msvc",
+    "version": "1.2.19",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "clients/web",
+    "name": "@rolldown/pluginutils",
+    "version": "1.1.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "clients/web",
+    "name": "@types/react",
+    "version": "19.3.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "clients/web",
+    "name": "@types/react-dom",
+    "version": "19.3.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "clients/web",
+    "name": "@typescript/typescript-win32-x64",
+    "version": "7.0.2",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "clients/web",
+    "name": "csstype",
+    "version": "3.2.3",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "clients/web",
+    "name": "detect-libc",
+    "version": "2.1.2",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "clients/web",
+    "name": "fdir",
+    "version": "6.5.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "clients/web",
+    "name": "lightningcss",
+    "version": "1.33.0",
+    "license": "MPL-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "clients/web",
+    "name": "lightningcss-win32-x64-msvc",
+    "version": "1.33.0",
+    "license": "MPL-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "clients/web",
+    "name": "nanoid",
+    "version": "3.3.20",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "clients/web",
+    "name": "picocolors",
+    "version": "1.1.1",
+    "license": "ISC",
+    "distributed": false
+  },
+  {
+    "scope": "clients/web",
+    "name": "picomatch",
+    "version": "4.0.7",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "clients/web",
+    "name": "postcss",
+    "version": "8.5.33",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "clients/web",
+    "name": "react",
+    "version": "19.3.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "clients/web",
+    "name": "react-dom",
+    "version": "19.3.1",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "clients/web",
+    "name": "rolldown",
+    "version": "1.2.19",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "clients/web",
+    "name": "scheduler",
+    "version": "0.28.0",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "clients/web",
+    "name": "source-map-js",
+    "version": "1.2.2",
+    "license": "BSD-3-Clause",
+    "distributed": false
+  },
+  {
+    "scope": "clients/web",
+    "name": "tinyglobby",
+    "version": "0.2.17",
+    "license": "MIT",
+    "distributed": false
+  },
+  {
+    "scope": "clients/web",
+    "name": "typescript",
+    "version": "7.0.2",
+    "license": "Apache-2.0",
+    "distributed": false
+  },
+  {
+    "scope": "clients/web",
+    "name": "vite",
+    "version": "8.3.8",
+    "license": "MIT",
+    "distributed": false
+  }
+]

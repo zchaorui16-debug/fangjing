@@ -1,0 +1,43 @@
+{
+  "name": "memory-star-map",
+  "private": true,
+  "version": "0.1.0-alpha",
+  "type": "module",
+  "scripts": {
+    "dev": "node --experimental-strip-types scripts/framework.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --experimental-strip-types --test engine/*.test.ts",
+    "check:engine": "tsc -p engine/tsconfig.json",
+    "audit:release": "node scripts/audit-release.mjs",
+    "seed:demo": "node --experimental-strip-types scripts/seed-demo.mjs",
+    "dev:framework": "node --experimental-strip-types scripts/framework.mjs",
+    "build:web": "npm --prefix clients/web run build",
+    "test:framework": "node --experimental-strip-types --test tests/framework.test.mjs",
+    "dev:core": "node --experimental-strip-types engine/unified-dev.ts",
+    "stop": "node scripts/stop.mjs"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^3.8.1",
+    "js-tiktoken": "^1.0.21",
+    "lucide-react": "0.468.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "three": "0.181.1",
+    "fastify": "5.12.8",
+    "@fastify/static": "10.1.11",
+    "sharp": "0.35.5",
+    "js-yaml": "4.3.2",
+    "ws": "8.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "@types/three": "0.181.0",
+    "typescript": "5.9.3",
+    "vite": "7.2.2"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

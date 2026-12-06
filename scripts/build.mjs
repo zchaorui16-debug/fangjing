@@ -1,0 +1,1 @@
+import{spawnSync}from'node:child_process';for(const[script,args]of[['node_modules/typescript/bin/tsc',['-b']],['node_modules/vite/bin/vite.js',['build']]]){const r=spawnSync(process.execPath,[script,...args],{stdio:'inherit',env:{...process.env,VITE_UNIFIED_CHAT:'1'}});if(r.status)process.exit(r.status);}

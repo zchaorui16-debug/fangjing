@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 1688" fill="none">
+  <defs>
+    <linearGradient id="wave"><stop stop-color="#487e77" stop-opacity="0"/><stop offset=".5" stop-color="#6d9b88" stop-opacity=".2"/><stop offset="1" stop-color="#487e77" stop-opacity="0"/></linearGradient>
+    <linearGradient id="whale" x1="420" y1="1350" x2="600" y2="1450" gradientUnits="userSpaceOnUse"><stop stop-color="#4e847c" stop-opacity=".05"/><stop offset=".6" stop-color="#b7c4a3" stop-opacity=".32"/><stop offset="1" stop-color="#83afa3" stop-opacity=".09"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#3b736c" stop-opacity=".15"/><stop offset="1" stop-color="#10302e" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse cx="620" cy="1410" rx="310" ry="230" fill="url(#glow)"/>
+  <g stroke="url(#wave)">
+    <path d="M-90 1390C130 1300 180 1570 450 1400S650 1240 870 1260" stroke-width="1.5"/>
+    <path d="M-80 1402C160 1310 200 1550 440 1420S680 1210 860 1250"/>
+    <path d="M-70 1410C170 1330 220 1540 450 1440S650 1270 850 1268"/>
+    <path d="M-90 1500C100 1370 240 1600 420 1490S660 1400 850 1430" stroke-width="2"/>
+    <path d="M-90 1510C100 1380 230 1580 440 1500S660 1390 850 1440"/>
+    <path d="M-70 1520C110 1400 250 1570 460 1510S680 1400 860 1450"/>
+    <path d="M100 80C330 190 500 170 670 30S800-10 880 10"/>
+    <path d="M90 88C330 200 520 150 675 40S800-3 890 18" stroke-width="2"/>
+    <path d="M240 70C420 170 490 115 650 30S790-20 880-10"/>
+  </g>
+  <path d="M440 1431c43 9 85-32 115-46 35-16 62-11 77-26-4 35-29 63-60 76-37 14-78 19-111 5l-38 10 15-15-19-14z" fill="url(#whale)"/>
+  <path d="M454 1437c66 15 132-27 171-70-23 48-80 79-143 77M502 1444l-18 28 31-20M563 1385l-9-13 25 7" stroke="#95b6a5" stroke-opacity=".15"/>
+  <path d="M465 1440q95 0 157-67M480 1445q75 2 123-50" stroke="#c2cbaa" stroke-opacity=".12"/>
+  <path d="M650 1532h92M625 1542h120M666 1551h64M638 1558h96" stroke="url(#wave)" stroke-width="2"/>
+  <path d="M638 1242c17 3 26-8 26-23 7 20-6 35-26 23" fill="#d6d1a9" opacity=".3"/>
+  <g fill="#afc5b4" opacity=".28"><circle cx="70" cy="1325" r=".7"/><circle cx="201" cy="1420" r=".6"/><circle cx="299" cy="1324" r=".7"/><circle cx="580" cy="1284" r=".6"/><circle cx="696" cy="1196" r=".7"/><circle cx="730" cy="1470" r=".6"/><circle cx="640" cy="70" r=".6"/><circle cx="520" cy="120" r=".8"/></g>
+</svg>

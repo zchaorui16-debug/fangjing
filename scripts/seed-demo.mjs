@@ -1,0 +1,1 @@
+import{fixtureMessages}from'../engine/fixtures.ts';for(const body of fixtureMessages){const r=await fetch('http://127.0.0.1:6180/api/messages',{method:'POST',headers:{'Content-Type':'application/json',Authorization:'Bearer mock-admin-local'},body:JSON.stringify(body)});if(!r.ok)throw Error(await r.text());}console.log('Synthetic demo evidence only; no model calls.');

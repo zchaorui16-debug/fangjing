@@ -1,0 +1,17 @@
+{
+  "name": "瑙掕壊",
+  "short_name": "瑙掕壊",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0b171a",
+  "theme_color": "#0b171a",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

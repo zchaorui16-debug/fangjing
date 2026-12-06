@@ -1,0 +1,9 @@
+{
+  "mode": "Mock only",
+  "initialNodes": 2,
+  "chatCompleted": true,
+  "originalsSaved": true,
+  "idempotentMessage": true,
+  "restartHistoryRetained": true,
+  "paidRequests": 0
+}

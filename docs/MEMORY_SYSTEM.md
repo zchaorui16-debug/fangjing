@@ -1,0 +1,11 @@
+# 记忆形成、检索与上下文
+
+EvidenceInput保留ID、角色、subjectId、eventAt和recordedAt。store.ingest去重，revise追加message_versions，不以摘要覆盖原文。数据路径被限制在项目dev-data，不能用API读取任意电脑数据库。
+
+提取分规则和适配器：extractMessages处理确定性路径，extractWithAdapter与fastClauseAdapter生成候选并校验跨度。推断/假设/引用不能自动获得事实地位；缺少结构化记忆不等于历史不存在。
+
+检索有两条容易混淆的路径：结构化retrieve使用字段、时间及semanticScores概念辅助；retrieveEvidence使用原文FTS/词法和可选PretrainedRetriever模型通道，经recallEvidence融合。后者模型为Xenova/bge-small-zh-v1.5，首次不自动下载，未缓存时报告词法回退。RRF整合排名，不把分值当作真实性证明。
+
+ContextManager固定层、成长、近期、摘要、长期及工具层都有预算。旧摘要保留来源，源失效不能用旧缓存复活。公开示例计数器是保守估算，目标模型实际Tokenizer/供应商usage需另行校准。保存成功不证明提取或最终回答语义正确。
+
+历史导入策略只保留候选，不把批量历史自动升级为当前人格规则；本公开包不带私人迁移清单和来源映射。实际成长规则、独立证据去重和撤回位于growth.ts，仍有质量上限。
